@@ -1,1 +1,11 @@
 .well-known
+# Customer quote requests (personal data) and local config
+site/requests/
+requests/
+site/config.php
+
+# Editor swap/backup files and OS cruft
+*.swp
+*.swo
+*~
+.DS_Store
